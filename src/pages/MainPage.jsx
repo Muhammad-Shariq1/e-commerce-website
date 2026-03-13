@@ -1,6 +1,7 @@
 import React from 'react'
 import Header from '../components/Header'
 import mainpage  from "../assets/mainpage.png";
+import Card from '../components/Card';
 
 
 const MainPage = () => {
@@ -35,10 +36,49 @@ const MainPage = () => {
 
       </div>
     </div>
-
-  <h1 className='text-[60px]  font-bold uppercase mt-20 text-center ' >new arrival</h1>
 <div>
-  
+<h1 className='text-[60px]  font-bold uppercase mt-20 text-center ' >new arrival</h1>
+<div  className='flex gap-20 justify-center mt-20 ' >
+  <div>
+  <Card  title={"t-shirt with tape details"} rating={4} price={"12"} />
+  </div>
+  <div>
+  <Card  title={"t-shirt with tape details"} rating={4} price={"12"} />
+  </div>
+  <div>
+  <Card  title={"t-shirt with tape details"} rating={4} price={"12"} />
+  </div>
+  <div>
+  <Card  title={"t-shirt with tape details"} rating={4} price={"12"} />
+  </div>
+</div>
+</div>
+
+<div>
+<h1 className='text-[60px]  font-bold uppercase mt-20 text-center ' >top selling</h1>
+<div  className='flex gap-20 justify-center mt-20 ' >
+  <div>
+  <Card  title={"t-shirt with tape details"} rating={4} price={"12"} />
+  </div>
+  <div>
+  <Card  title={"t-shirt with tape details"} rating={4} price={"12"} />
+  </div>
+  <div>
+  <Card  title={"t-shirt with tape details"} rating={4} price={"12"} />
+  </div>
+  <div>
+  <Card  title={"t-shirt with tape details"} rating={4} price={"12"} />
+  </div>
+</div>
+</div>
+
+<div className='flex justify-center' >
+<div className='bg-[#dcdad9] w-[1200px] rounded-4xl  h-[600px] mt-20 mb-20 ' >
+<h1 className='text-[60px] mt-5 font-bold uppercase  text-center ' >top selling</h1>
+<div className='bg-[#ffffff] w-[350px] rounded-4xl  h-[250px] ml-10  ' >
+
+</div>
+</div>
 </div>
     </>
   )
