@@ -72,14 +72,24 @@ const MainPage = () => {
 </div>
 </div>
 
-<div className='flex justify-center' >
+{/* <div className='flex justify-center' >
 <div className='bg-[#dcdad9] w-[1200px] rounded-4xl  h-[600px] mt-20 mb-20 ' >
 <h1 className='text-[60px] mt-5 font-bold uppercase  text-center ' >top selling</h1>
 <div className='bg-[#ffffff] w-[350px] rounded-4xl  h-[250px] ml-10  ' >
 
 </div>
 </div>
+</div> */}
+<div>
+<Card  title={"Sara.m" }  review={"I'm blown away by the quality and style of the clothes I received from Shop.co. From casual wear to elegant dresses, every piece I've bought has exceeded my expectations."} />
+
+<Card  title={"Sara.m" }  review={"I'm blown away by the quality and style of the clothes I received from Shop.co. From casual wear to elegant dresses, every piece I've bought has exceeded my expectations."} />
+
+<Card  title={"Sara.m" }  review={"I'm blown away by the quality and style of the clothes I received from Shop.co. From casual wear to elegant dresses, every piece I've bought has exceeded my expectations."} />
 </div>
+
+
+
     </>
   )
 }
